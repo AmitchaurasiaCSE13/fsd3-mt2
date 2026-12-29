@@ -13,5 +13,5 @@ export default function App(){
   },[])
   return <><Navbar route={route}/><main key={route}>
     {route==='#report'?<ReportItem/>:route==='#browse'?<BrowseItems/>:route.startsWith('#item/')?<ItemDetails id={route.slice(6)}/>:<Dashboard/>}
-    </main><footer>Amit Kumar Chaurasia · 2500320100173CSE 13</footer></>
+    </main><footer>Amit Kumar Chaurasia · 2500320100173 · CSE 13</footer></>
 }
